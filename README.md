@@ -8,11 +8,10 @@
 </p>
 
 
-# Mateusz Miśkiewicz
+## About me
 
 Software Developer with a background in test automation, currently focused on backend development.
 
----
 ## Languages & Tools
 
 <table align="center">
